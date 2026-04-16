@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="topic">
+    <topic action="DELETE">
+        <active>true</active>
+        <apply_to_child_topics>false</apply_to_child_topics>
+        <available_for/>
+        <banner_image/>
+        <banner_image_url/>
+        <description>Topic allows users to view their open NeedIt records</description>
+        <enable_user_criteria_check>false</enable_user_criteria_check>
+        <icon/>
+        <icon_url/>
+        <name>View Open NeedIt Records</name>
+        <not_available_for/>
+        <order/>
+        <parent_topic/>
+        <sys_class_name>topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 06:13:51</sys_created_on>
+        <sys_id>8a234699c314071044d4bd43e4013159</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>View Open NeedIt Records</sys_name>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1096249_needit_1">1032c619c314071044d4bd43e401310d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">1032c619c314071044d4bd43e401310d</sys_scope>
+        <sys_update_name>topic_8a234699c314071044d4bd43e4013159</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 06:13:51</sys_updated_on>
+        <taxonomy display_value="Employee">1f5d5a40c3203010069aec4b7d40dd93</taxonomy>
+        <template display_value="emp_taxonomy_topic">4fb26c9cc3d030102ec1a589a840ddbd</template>
+        <topic_based_navigation>false</topic_based_navigation>
+        <topic_contributor/>
+        <topic_manager/>
+        <topic_path/>
+    </topic>
+    <sys_translated_text action="DELETE" query="documentkey=8a234699c314071044d4bd43e4013159"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="NeedIt Virtual Agent Conversations">1032c619c314071044d4bd43e401310d</application>
+        <file_path/>
+        <instance_id>300bde7d1b32fd10fe1b43f4bd4bcbee</instance_id>
+        <instance_name>dev228938</instance_name>
+        <name>topic_8a234699c314071044d4bd43e4013159</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="topic"><topic action="INSERT_OR_UPDATE"><active>true</active><apply_to_child_topics>false</apply_to_child_topics><available_for/><banner_image/><banner_image_url/><description>Topic allows users to view their open NeedIt records</description><enable_user_criteria_check>false</enable_user_criteria_check><icon/><icon_url/><name>View Open NeedIt Records</name><not_available_for/><order/><parent_topic/><sys_class_name>topic</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-04-16 06:13:51</sys_created_on><sys_id>8a234699c314071044d4bd43e4013159</sys_id><sys_mod_count>0</sys_mod_count><sys_name>View Open NeedIt Records</sys_name><sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1096249_needit_1">1032c619c314071044d4bd43e401310d</sys_package><sys_policy/><sys_scope display_value="NeedIt Virtual Agent Conversations">1032c619c314071044d4bd43e401310d</sys_scope><sys_update_name>topic_8a234699c314071044d4bd43e4013159</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-04-16 06:13:51</sys_updated_on><taxonomy display_value="Employee">1f5d5a40c3203010069aec4b7d40dd93</taxonomy><template display_value="emp_taxonomy_topic">4fb26c9cc3d030102ec1a589a840ddbd</template><topic_based_navigation>false</topic_based_navigation><topic_contributor/><topic_manager/><topic_path/></topic><sys_translated_text action="delete_multiple" query="documentkey=8a234699c314071044d4bd43e4013159"/></record_update>]]></payload>
+        <payload_hash>-244020253</payload_hash>
+        <record_name>View Open NeedIt Records</record_name>
+        <reverted_from/>
+        <source>d032c619c314071044d4bd43e4013112</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 06:13:51</sys_created_on>
+        <sys_id>54438a99c314071044d4bd43e40131e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19d94ecabb30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 06:13:51</sys_updated_on>
+        <type>Topic</type>
+        <update_guid>14438a9981140710c5d89064905e84e2</update_guid>
+        <update_guid_history>14438a9981140710c5d89064905e84e2:-244020253</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="View Open NeedIt Records">29b34ad9c314071044d4bd43e401318c</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 06:15:52</sys_created_on>
+        <sys_db_object display_value="Topic" name="topic">topic</sys_db_object>
+        <sys_id>44a2ae5cddd64485a6e53d201d2d8979</sys_id>
+        <sys_metadata>8a234699c314071044d4bd43e4013159</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>View Open NeedIt Records</sys_name>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1096249_needit_1">1032c619c314071044d4bd43e401310d</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">1032c619c314071044d4bd43e401310d</sys_scope>
+        <sys_scope_delete display_value="">2ce20cb0dfc441bc9e9e876083853b90</sys_scope_delete>
+        <sys_update_name>topic_8a234699c314071044d4bd43e4013159</sys_update_name>
+        <sys_update_version display_value="topic_8a234699c314071044d4bd43e4013159">54438a99c314071044d4bd43e40131e3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 06:15:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

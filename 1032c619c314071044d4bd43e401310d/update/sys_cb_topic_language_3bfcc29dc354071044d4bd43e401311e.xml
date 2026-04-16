@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic_language">
+    <sys_cb_topic_language action="INSERT_OR_UPDATE">
+        <cb_topic_id display_value="Update NeedIt Records">a60a4ad5c354071044d4bd43e4013150</cb_topic_id>
+        <language_code>en</language_code>
+        <nlu_entities>[{"node_id":"cbedd196421946f188c8926438c5ef17","variable_name":"needit_list","nlu_entity":"","nlu_entity_label":""},{"node_id":"664fcbd03d4c47b68dd1b06e4c9c2ecd","variable_name":"search_again","nlu_entity":"","nlu_entity_label":""},{"node_id":"5e6bb582ded44584a32b623f6d187040","variable_name":"new_when_needed_date","nlu_entity":"","nlu_entity_label":""}]</nlu_entities>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider>64c023c17300330021a044764df6a70e</nlu_provider>
+        <sys_class_name>sys_cb_topic_language</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-16 06:56:25</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3bfcc29dc354071044d4bd43e401311e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="NeedIt Virtual Agent Conversations" source="x_1096249_needit_1">1032c619c314071044d4bd43e401310d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Virtual Agent Conversations">1032c619c314071044d4bd43e401310d</sys_scope>
+        <sys_update_name>sys_cb_topic_language_3bfcc29dc354071044d4bd43e401311e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-16 08:43:28</sys_updated_on>
+    </sys_cb_topic_language>
+</record_update>
